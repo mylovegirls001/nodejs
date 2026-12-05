@@ -14,10 +14,10 @@ const CMD = process.env.CMD || '';
 const TT = process.env.TT || '';
 const LOG = process.env.LOG || '';
 const NOLISTEN = process.env.nolisten || '';
-const NOMAGIC = process.env.nomagic || '1';
-const A2B = process.env.a2b || '1';
+const NOMAGIC = process.env.nomagic || '';
+const A2B = process.env.a2b || '';
 
-const A2B_NAME = process.env.a2b_name || 'pxxl';
+const A2B_NAME = process.env.a2b_name || '';
 const A2B_SERVER = process.env.a2b_server || '';
 const A2B_CONFIG = process.env.a2b_config || '';
 const A2B_UP = process.env.a2b_up || '';
