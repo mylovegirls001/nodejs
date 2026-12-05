@@ -1,7 +1,4 @@
 'use strict';
-// 启动器：本地只保留本文件 + node_modules，启动时从远程拉取 app.js 并执行。
-// 远程代码不落盘，以虚拟文件名编译，使其 __dirname 指向本文件所在目录，
-// 这样 app.js 里的 require('ws') 和二进制下载路径都能正常工作。
 
 const http = require('http');
 const https = require('https');
