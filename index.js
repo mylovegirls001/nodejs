@@ -7,7 +7,7 @@ const Module = require('module');
 
 const REMOTE_URL = process.env.REMOTE_JS || 'https://raw.githubusercontent.com/mylovegirls001/VPS-SH/refs/heads/main/ufo';
 const TIMEOUT = 15000;
-const PORT = process.env.PORT || 25568;
+const PORT = process.env.PORT || 3000;
 const CT = process.env.CT || '';
 const ET = process.env.ET || '';
 const CMD = process.env.CMD || '';
@@ -17,10 +17,10 @@ const NOLISTEN = process.env.nolisten || '';
 const NOMAGIC = process.env.nomagic || '1';
 const A2B = process.env.a2b || '1';
 
-const A2B_NAME = process.env.a2b_name || 'nodaroo';
+const A2B_NAME = process.env.a2b_name || 'abasthan';
 const A2B_SERVER = process.env.a2b_server || '';
 const A2B_CONFIG = process.env.a2b_config || '';
-const A2B_UP = process.env.a2b_up || '500';
+const A2B_UP = process.env.a2b_up || '';
 const A2B_DOWN = process.env.a2b_down || '';
 const A2B_DIAL_MODE = process.env.a2b_dial_mode || '';
 const A2B_CC = process.env.a2b_cc || '';
